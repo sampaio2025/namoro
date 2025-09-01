@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Você ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <audio autoplay loop>
+    <source src="musica/luan-santana-te-vivo.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="container">
+    <h1>Para o Amor da Minha Vida 💕</h1>
+    <p class="mensagem">Cada momento ao seu lado é especial. Esse site é só para te lembrar o quanto você é incrível!
+    </p>
+
+    <!-- Contador -->
+    <div class="contador">
+      <h2>Estamos juntos há:</h2>
+      <p id="tempo-juntos"></p>
+    </div>
+
+    <!-- Galeria de fotos -->
+    <div class="fotos">
+      <img src="img/ft 1.jpg" style="width: 500px;" alt="Foto 1">
+      <img src="img/ft 2.jpg " style="width: 500px;" alt="Foto 2">
+      <img src="img/ft 3.jpg" style="width: 500px;" alt="Foto 3">
+    </div>
+
+    <!-- Vídeo -->
+    <div class="video">
+      <h2>Nosso vídeo 💞</h2>
+      <video controls>
+        <source src="img/VIDEO-2025-09-01-15-36-09.mp4" type="video/mp4">
+        Seu navegador não suporta vídeos.
+      </video>
+    </div>
+
+    <!-- Surpresa -->
+    <button onclick="mostrarSurpresa()">Clique aqui 💌</button>
+    <p id="surpresa" class="oculto">Hoje a gente completa 7 meses juntos, e eu só consigo sentir gratidão por cada
+      momento que vivi ao seu lado. Parece que foi ontem que tudo começou, e ao mesmo tempo parece que já passou uma
+      vida inteira, porque nesses meses aprendi, cresci e vivi coisas que só fizeram sentido porque foi com você.
+
+      Obrigado por ser meu porto seguro, por me fazer rir até nas horas em que eu só queria chorar, por me apoiar mesmo
+      quando eu nem sabia direito o que queria. Obrigado pela paciência, pelo carinho nos detalhes e até pelas nossas
+      pequenas discussões, porque até elas mostram o quanto a gente se importa um com o outro.
+
+      Foram 7 meses de descobertas, de cumplicidade, de risadas, de saudade e de muito amor. E se em tão pouco tempo a
+      gente já construiu tanta coisa bonita, eu fico imaginando tudo o que ainda está por vir. Só quero continuar ao seu
+      lado, escrevendo nossa história e transformando cada dia em uma lembrança boa.
+
+      Eu te amo, e que esse seja apenas o começo de muitos e muitos meses, anos e eternidades juntos. ❤️</p>
+  </div>
+
+  <!-- Canvas para corações -->
+  <canvas id="hearts"></canvas>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
